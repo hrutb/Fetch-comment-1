@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment-fetch</title>
+
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+   <link rel="stylesheet" href="./assets/css/style.css">
+
+
+
+</head>
+    <body>
+
+      <div class="container">
+        <div class="row">
+            <div class="col-md-8 offset-md-2 mt-4">
+               <div class="card">
+                  <div class="card-header bg-primary">
+
+
+                  </div>
+                 <form action="" id="commentForm">
+                     <div class="card-body">
+                         <div class="form-group">
+                            <label for="name">Name<span>*</span></label>
+                            <input  required type="text" id="name" class="form-control">
+                         </div>
+                         <div class="form-group">
+                            <label for="email">Email<span>*</span></label>
+                            <input required type="email" id="email" class="form-control">
+                         </div>
+
+                         <div class="form-group">
+                            <label for="body">Comment<span>*</span></label>
+                            <input required rows="4" id="body" class="form-control">
+                         </div>
+                     </div>
+                      <div class="card-footer">
+                         <button class="btn btn-block btn-outline-primary" id="addComment">Add comment</button>
+                         <button class="btn btn-block btn-outline-primary d-none" id="updateComment" type="button">Update comment</button>
+
+                      </div>
+                 </form>
+
+               </div>
+            </div>
+        </div>
+      </div>
+
+
+         
+      <div class="container-fluid">
+        <div class="row" id="commentContainer">
+             <!-- <div class="col-md-4 mb-4 mt-5">
+                <div class="card">
+                
+                  <div class="card-header">
+                </div>
+                
+                <div class="card-body">
+                   
+                      <figure>
+                           <img src="./assets/image/user.png" alt="">
+                        
+                         <figcaption>
+                            <h4>Name</h4>    
+                            <h5>Email</h5>
+                            <p>Comment</p>
+                        </figcaption>
+
+                    </figure>
+                  
+                </div>
+                 
+                  <div class="card-footer d-flex justify-content-between ">
+                         <button class="btn btn-inline-block btn-outline-primary">Edit</button>
+                         <button class="btn btn-inline-block btn-outline-warning">Remove</button>
+
+                  </div>
+
+               </div>
+                
+                
+
+             </div> -->
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       <div class="spinner d-none" id="spinner">
+              <div class="spinner-grow text-primary" role="status">
+                <span class="sr-only">Loading...</span>
+              </div>
+          </div>
+        
+        
+        
+        
+        
+        
+        <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+      
+        <script src="./assets/js/app.js"></script>
+
+
+   </body>
+</html>
